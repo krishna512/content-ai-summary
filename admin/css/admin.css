@@ -1,0 +1,11 @@
+/* Add spinner styling */
+.spinner {
+    visibility: visible;
+    display: inline-block;
+    float: none;
+    margin: 0 0 0 8px;
+}
+
+.spinner.is-active {
+    visibility: visible;
+}
